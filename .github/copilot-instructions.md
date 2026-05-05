@@ -1,0 +1,5 @@
+- [x] Project scaffolded with Vite + React in 'talent-meets-ideas'.
+- [ ] Customize the project for a job/skills marketplace (user skill posting, HR skill matching, subscription logic, modern UI, routing).
+- [ ] Install required extensions (none specified by setup info).
+- [ ] Compile and verify the project builds.
+- [ ] Add README.md and update documentation.
